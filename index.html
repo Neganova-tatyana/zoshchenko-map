@@ -2,7 +2,11 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>География Зощенко</title>
+    <title>География рассказов М.М. Зощенко · 1920-е · интерактивная карта</title>
+    <meta name="description" content="Интерактивная карта локаций из рассказов Михаила Зощенко 1920-х годов: города, улицы, деревни, заграница, цитаты, категории упоминаний. Проект DigitalClio.">
+    <meta name="keywords" content="Зощенко, карта, география, локации, рассказы, 1920-е, литературная карта, DigitalClio">
+    <meta name="author" content="Неганова Татьяна">
+    <link rel="canonical" href="https://neganova-tatyana.github.io/zoshchenko-map/">
     <style>
         body { margin: 0; font-family: 'Segoe UI', Arial, sans-serif; background: #121212; color: #f0f0f0; }
         .tabs { display: flex; gap: 10px; padding: 12px 20px; background: #1a1a1a; border-bottom: 1px solid #333; }
@@ -12,14 +16,18 @@
         }
         button:hover { background: #444; }
         button.active { background: #FF6B6B; color: #121212; font-weight: 600; border-color: #FF6B6B; }
-        iframe { width: 100%; height: calc(100vh - 55px); border: none; display: none; }
+        iframe { width: 100%; height: calc(100vh - 115px); border: none; display: none; }
         iframe.active { display: block; }
+        .desc { padding: 8px 20px; font-size: 13px; color: #aaa; background: #1a1a1a; border-bottom: 1px solid #333; }
     </style>
 </head>
 <body>
     <div class="tabs">
         <button class="active" onclick="show('all', this)">Все локации</button>
         <button onclick="show('villages', this)">Деревни и сёла</button>
+    </div>
+    <div class="desc">
+        Интерактивная карта локаций из рассказов М.М. Зощенко 1920-х годов: города, улицы, деревни, заграница, цитаты и категории упоминаний.
     </div>
 
     <iframe id="all" class="active" src="zoshchenko_map_v2.html"></iframe>
